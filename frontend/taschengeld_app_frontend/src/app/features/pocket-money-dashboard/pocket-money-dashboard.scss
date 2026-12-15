@@ -1,0 +1,41 @@
+@use '../../styles/abstract/color_variables' as color;
+
+
+$main-padding: 48px;
+
+
+.border-b{
+    border-bottom-style: var(--tw-border-style);
+    border-bottom-width: 1px;
+}
+
+.border-header {
+    border-color: color-mix(in oklab, color.$light_green 20%, transparent);
+}
+
+.bg-header {
+    background-color: color-mix(in oklab, color.$dark_green 95%, transparent);
+}
+
+.text-light-green {
+    color: color.$light_green;
+}
+
+.bg-dashboard {
+    background-color: color.$dark_green;
+}
+
+.min-h-screen {
+    min-height: 100vh;
+}
+
+.header-container {
+    margin: 0 auto;
+    display: flex;
+    height: 5rem;
+    max-width: calc(1280px - 2 * $main-padding);
+    align-items: center;
+    justify-content: space-between;
+    padding-left: $main-padding;
+    padding-right: $main-padding;
+}

@@ -2,7 +2,11 @@
 
 
 $main-padding: 48px;
+$--spacing: 0.25rem;
 
+header{
+    font-family: var(--font-family-default);
+}
 
 .border-b{
     border-bottom-style: var(--tw-border-style);
@@ -38,4 +42,59 @@ $main-padding: 48px;
     justify-content: space-between;
     padding-left: $main-padding;
     padding-right: $main-padding;
+    text-decoration: none;
+    
+    &__elements-left {
+        gap: 12px;
+        margin: 0;
+    }
+
+    &__icon-left {
+        display:grid;
+        height: calc($--spacing * 10);
+        width:  calc($--spacing * 10);
+        place-items: center;
+        border-radius: calc(infinity * 1px);
+        background-color: color.$light_green;
+        color: color.$dark_green;
+        font-weight: bold;
+    }
+
+    &__app-name {
+        font-size: 36px;
+        font-weight: bold;
+        line-height: 1;
+        letter-spacing: -0.03em;
+        color: color.$light_green;
+    }
+
+    &__elements-right {
+        gap: 16px;
+        margin: 0;
+    }
+
+    &__section-title {
+        opacity: 0.6;
+        font-size: 18px;
+        width: 90px;
+    }
+
+    &__user-icon-buttom {
+        display: grid;
+        height: calc($--spacing * 10);
+        width:  calc($--spacing * 10);
+        place-items: center;
+        border-radius: calc(infinity * 1px);
+        border: 1px solid color-mix(in oklab, color.$light_green 40%, transparent);
+        background-color: color.$dark_green;
+        color: color.$light_green;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background-color 0.3s, color 0.3s;
+        
+        &:hover {
+            background-color: color-mix(in oklab, color.$light_green 100%, transparent);
+            color: color.$dark_green;
+        }
+    }
 }

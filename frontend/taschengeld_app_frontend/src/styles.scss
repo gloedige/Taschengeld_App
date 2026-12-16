@@ -1,6 +1,13 @@
-/* You can add global styles to this file, and also import other style files */
+@use 'app/styles/base/fonts';
+
 @property --tw-border-style {
     syntax: "*";
     inherits: false;
     initial-value: solid;
+}
+
+:root {
+    --font-family-default: 'DM Sans', sans-serif;
+    --font-family-text-default: "Nerko", serif;
+    --font-family-text-bold: "Nokora Bold", serif;
 }

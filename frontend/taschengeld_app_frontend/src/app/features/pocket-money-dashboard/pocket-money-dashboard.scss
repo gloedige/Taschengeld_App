@@ -4,7 +4,7 @@
 $main-padding: 48px;
 $--spacing: 0.25rem;
 
-header{
+header, main{
     font-family: var(--font-family-default);
 }
 
@@ -47,6 +47,7 @@ header{
     &__elements-left {
         gap: 12px;
         margin: 0;
+        padding: 0;
     }
 
     &__icon-left {
@@ -71,6 +72,7 @@ header{
     &__elements-right {
         gap: 16px;
         margin: 0;
+        padding: 0;
     }
 
     &__section-title {
@@ -91,10 +93,54 @@ header{
         font-weight: bold;
         cursor: pointer;
         transition: background-color 0.3s, color 0.3s;
-        
+
         &:hover {
             background-color: color-mix(in oklab, color.$light_green 100%, transparent);
             color: color.$dark_green;
+        }
+    }
+}
+
+.pocket-money-dashboard {
+    padding: 32px $main-padding;
+    margin: 0 auto;
+}
+
+.headline-section {
+    margin-bottom: 48px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+    
+    &__title-wrapper h1 {
+        font-size: 48px;
+        font-weight: semi-bold;
+        line-height: 1;
+        letter-spacing: -0.03em;
+        color: color.$light_green;
+        margin: 0;
+    }
+
+    &__title-wrapper p {
+        font-size: 18px;
+        opacity: 0.6;
+        margin: 16px 0 0 0;
+    }
+
+    &__laste-update {
+        display: flex;
+        align-items: center;
+        font-size: 14px;
+        opacity: 0.6;
+
+        &-icon {
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            margin-right: 8px;
+            background-color: color.$light_green;
+            border-radius: 50%;
         }
     }
 }

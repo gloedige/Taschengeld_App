@@ -7,9 +7,23 @@
             </a>
             <div class="header-container header-container__elements-right">
                 <span class="hidden header-container__section-title">Übersicht</span>
-                <button type="button" class="header-container__user-icon-buttom transition hover:bg-[#8fcd83] hover:text-[#0a0f0c]" aria-label="Profil öffnen">JS</button>
+                <button type="button" class="header-container__user-icon-buttom" aria-label="Profil öffnen">JS</button>
             </div>
         </div>
     </header>
+    <main class="pocket-money-dashboard">
+        <section class="headline-section">
+            <div class="headline-section__title-wrapper">
+                <h1>Taschengeld im Blick.</h1>
+                <p>Verwalte Guthaben und Ausgaben für deine Kinder.</p>
+            </div>
+            <div class="headline-section__laste-update">
+                <span class="headline-section__laste-update-icon"></span>
+                Zuletzt aktualisiert: {{ lastUpdateOrNewBooking()}}
+            </div>
+        </section>
+        <section></section>
+        <section></section>
+    </main>
 </div>
 

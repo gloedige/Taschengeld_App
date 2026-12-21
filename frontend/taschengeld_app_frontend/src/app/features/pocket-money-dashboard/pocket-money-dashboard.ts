@@ -10,4 +10,5 @@ import { LastUpdatedService } from '../services/last-updated-service';
 })
 export class PocketMoneyDashboard {
   lastUpdateOrNewBooking = new LastUpdatedService().lastUpdateOrNewBooking;
+  childrenCount = 2; // TODO: Replace with dynamic children count from service
 }

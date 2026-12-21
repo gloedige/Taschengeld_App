@@ -144,3 +144,52 @@ header, main{
         }
     }
 }
+
+.children-heading {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+
+    &__title-wrapper {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 8px;
+    }
+
+    & h2{
+        font-size: 20px;
+        font-weight: bold;
+        margin: 0;
+    }
+
+    &__amount {
+        font-size: 16px;
+        font-weight: bold;
+    }
+
+    &__add-child {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 14px;
+        padding: 8px;
+        border: 1px solid color-mix(in oklab, color.$light_green 40%, transparent);
+        border-radius: 16px;
+        background-color: color.$dark_green;
+        color: color.$light_green;
+        cursor: pointer;
+
+        &-icon {
+            display: inline-block;
+            width: 16px;
+            height: 16px;
+        }
+
+        &:hover {
+            background-color: color-mix(in oklab, color.$light_green 100%, transparent);
+            color: color.$dark_green;
+        }
+    }
+}

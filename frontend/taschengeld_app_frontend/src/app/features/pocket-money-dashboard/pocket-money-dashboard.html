@@ -22,7 +22,20 @@
                 Zuletzt aktualisiert: {{ lastUpdateOrNewBooking()}}
             </div>
         </section>
-        <section></section>
+        <section aria-label="children heading">
+            <div class="children-heading">
+                <div class="children-heading__title-wrapper"> 
+                    <h2>Meine Kinder</h2>
+                    <span class="children-heading__amount">{{ childrenCount }}</span>
+                </div>
+                <button type="button" class="children-heading__add-child">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" class="children-heading__add-child-icon">
+                        <path d="M12 5v14m-7-7h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Kind hinzufügen
+                </button>
+            </div>
+        </section>
         <section></section>
     </main>
 </div>

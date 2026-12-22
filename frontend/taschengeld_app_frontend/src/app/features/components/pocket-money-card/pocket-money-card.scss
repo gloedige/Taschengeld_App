@@ -1,0 +1,50 @@
+@use '../../../styles/abstract/color_variables' as color;
+
+$--spacing: 0.25rem;
+
+.pocket-money-card {
+    display:flex;
+    min-height: 390px;
+    flex-direction: column;
+    border-radius: calc($--spacing * 7);
+    border: 1px solid;
+    background-color: color-mix(in oklab, color.$light_green 10%, transparent);
+    border-color: color-mix(in oklab, color.$light_green 25%, transparent);
+
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: calc($--spacing * 2);
+
+    &__icon {
+        display: grid;
+        place-items: center;
+        width: calc($--spacing * 14);
+        height: calc($--spacing * 14);
+        color: color.$dark_green;
+        border-radius: 1rem;
+        background-color: color.$light_green;
+    }
+    
+    &__age {
+        font-size: 1rem;
+        font-weight: bold;
+        opacity: 0.7;
+        border-color: color-mix(in oklab, color.$light_green 25%, transparent);
+        border: 1px solid;
+        border-color: color-mix(in oklab, color.$light_green 25%, transparent);
+        border-radius: calc(infinity * 1px);
+        padding-inline: calc($--spacing * 3);
+        padding: 6px 12px;
+    }
+}
+
+@media (width >= 40rem){
+
+    .pocket-money-card {
+        padding: calc($--spacing * 7);
+    }
+}

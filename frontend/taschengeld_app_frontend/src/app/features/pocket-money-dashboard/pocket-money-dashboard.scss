@@ -173,10 +173,11 @@ header, main{
         display: flex;
         align-items: center;
         gap: 8px;
-        font-size: 14px;
+        font-size: 16px;
         padding: 8px;
-        border: 1px solid color-mix(in oklab, color.$light_green 40%, transparent);
-        border-radius: 16px;
+        // border: 1px solid color-mix(in oklab, color.$light_green 40%, transparent);
+        // border-radius: 16px;
+        border: none;
         background-color: color.$dark_green;
         color: color.$light_green;
         cursor: pointer;
@@ -188,8 +189,28 @@ header, main{
         }
 
         &:hover {
-            background-color: color-mix(in oklab, color.$light_green 100%, transparent);
-            color: color.$dark_green;
+            // background-color: color-mix(in oklab, color.$light_green 100%, transparent);
+            color: color.$light_green;
+            opacity: 0.7;
         }
+    }
+}
+
+main{
+    margin: 0 auto;
+    max-width: calc(1280px - 2 * $main-padding);
+}
+
+.children-card-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: calc($--spacing * 4);
+    box-sizing: border-box;
+    padding: 0;
+}
+
+@media (width >= 64rem) {
+    .children-card-wrapper {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 }

@@ -4,13 +4,19 @@ $--spacing: 0.25rem;
 
 .pocket-money-card {
     display:flex;
-    min-height: 390px;
+    // min-height: 390px;
     flex-direction: column;
     border-radius: calc($--spacing * 7);
     border: 1px solid;
     background-color: color-mix(in oklab, color.$light_green 10%, transparent);
     border-color: color-mix(in oklab, color.$light_green 25%, transparent);
+    transition: translate 0.3s ease;
 
+    &:hover {
+        translate: 0 -3px;
+        border-color: color-mix(in oklab, color.$light_green 60%, transparent);
+        background-color: color-mix(in oklab, color.$light_green 7%, transparent);
+    }
 }
 
 .card-header {
@@ -22,6 +28,7 @@ $--spacing: 0.25rem;
     &__icon {
         display: grid;
         place-items: center;
+        font-weight: bold;
         width: calc($--spacing * 14);
         height: calc($--spacing * 14);
         color: color.$dark_green;
@@ -38,7 +45,131 @@ $--spacing: 0.25rem;
         border-color: color-mix(in oklab, color.$light_green 25%, transparent);
         border-radius: calc(infinity * 1px);
         padding-inline: calc($--spacing * 3);
-        padding: 6px 12px;
+        padding: 6px 14px;
+    }
+}
+
+.card-name-container {
+    margin-top: calc($--spacing * 7);
+    
+    h3 {
+        font-size: 1.75rem;
+        font-weight: 600;
+        margin: 0;
+        line-height: calc(2/1.5);
+    }
+    
+    p {
+        margin: calc($--spacing * 1) 0 0 0;
+        font-size: 1rem;
+        opacity: 0.5;
+    }
+}
+
+.card-balance {
+    margin-top: calc($--spacing * 7);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-block: calc($--spacing * 5);
+    border-color: color-mix(in oklab, #8fcd83 15%, transparent);
+    border-block-style: var(--tw-border-style);
+    border-block-width: 1px;
+
+    @property --tw-border-style {
+        syntax: "*";
+        inherits: false;
+        initial-value: solid;
+    }
+
+
+    p {
+        
+        &:first-child {
+            margin: 0;
+            opacity: 0.5;
+            text-transform: uppercase;
+            letter-spacing: 0.14em;
+            font-size: 1rem;
+        }
+
+        &:last-child {
+            font-weight: bold;
+            font-size: 2.25rem;
+            letter-spacing: -0.05em;
+            margin: calc($--spacing * 2) 0 0 0;
+        }
+    }
+}
+
+.card-actions {
+    display: flex;
+    justify-content: space-between;
+    padding-top: calc($--spacing * 6);
+    align-items: flex-end;
+
+    button{
+
+        &:first-child {
+            display: flex;
+            align-items: center;
+            gap: calc($--spacing * 2);
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            color: inherit;
+            border-radius: 0;
+            background-color: transparent;
+            opacity: 1;
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            border: 0 solid;
+            font-size: 1rem;
+            font-weight: 600;
+            
+            &:hover {
+                opacity: 0.7;
+                gap: calc($--spacing * 3);
+            }
+            
+            .icon {
+                width: calc($--spacing * 4);
+                height: calc($--spacing * 4);
+            }
+        }
+
+        &:last-child {
+            display: flex;
+            align-items: center;
+            gap: calc($--spacing * 2);
+            padding-inline: calc($--spacing * 5);
+            cursor: pointer;
+            height: calc($--spacing * 11);
+            transition: background-color 0.3s ease;
+            color: color.$dark_green;
+            border-radius: calc(infinity * 1px);
+            background-color: color.$light_green;
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0 20px;
+            border: 0 solid;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            
+            &:hover {
+                opacity: 0.8;
+            }
+
+            &:active {
+                scale: 0.95;
+            }
+            
+            .icon {
+                width: calc($--spacing * 4);
+                height: calc($--spacing * 4);
+            }
+        }
     }
 }
 
